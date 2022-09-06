@@ -1,1 +1,1 @@
-Welcome to the GIS_Project wiki!
+## 이번 학기도 화이팅!
